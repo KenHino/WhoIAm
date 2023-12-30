@@ -9,4 +9,3 @@ Pkg.add("LiveServer")
 
 # Install the package of the ../
 Pkg.develop(PackageSpec(path = ".."))
-

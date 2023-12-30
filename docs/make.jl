@@ -6,15 +6,15 @@ makedocs(
     repo=Documenter.Remotes.GitHub("KenHino", ""),
     format=Documenter.HTML(;
         prettyurls=true,
-        assets=String[],
-        edit_link="main",
+        edit_link=nothing,
         lang="en",
+        assets = ["assets/colorschemes-docs.css"],
     ),
     source="src",
     build="build",
     pages = [
-        "index.md",
-        "HISTORY" => "history.md",
+        "HOME" => "index.md",
+        "NEWS" => "news.md",
         "MISC" => "misc.md",
     ]
 )

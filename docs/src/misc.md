@@ -1,3 +1,3 @@
-# MISC
+# MISC / その他
 
-This is a misc
+I will write something in the future.
