@@ -37,6 +37,7 @@ jobs:
           version: '1.9'
       - name: cmake
         run: |
+            mkdir build
             cd build
             cmake ..
             make

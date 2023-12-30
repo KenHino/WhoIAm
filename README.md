@@ -4,6 +4,7 @@ The profile page of Kentaro Hino. / 樋野 健太郎のプロフィールペー�
 ## How to build
 1. Install
 ```bash
+$ mkdir build
 $ cd build
 $ cmake ..
 $ make
