@@ -1,5 +1,13 @@
 ![](assets/kamogawa.jpg)
 # Home / ホーム
+
+## Index / 目次
+```@contents
+Pages = ["index.md",
+        "news.md",
+        "misc.md"]
+```
+
 ## Welcome / ようこそ
 ``(\hat{a}_{-}\hat{a}_{+}) \leftarrow``
 He is a man of creation and annihilation (I found this formula looks like an emoji). / 創造と消滅の男です（この式が絵文字に見えるというジョークです） 
@@ -56,9 +64,3 @@ He is a man of creation and annihilation (I found this formula looks like an emo
 - Email:
   `hino[at]theoc.kuchem.kyoto-u.ac.jp`
 
-## Index / 目次
-```@contents
-Pages = ["index.md",
-        "news.md",
-        "misc.md"]
-```
