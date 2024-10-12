@@ -1,4 +1,5 @@
 module WhoIAm
+__precompile__(false)
 
 using Documenter
 
