@@ -1,8 +1,4 @@
 @charset "UTF-8";
-img {
-    width: 50%;
-    height: 50%;
-}
 .theme-switcher {
     display: none !important;
 }
