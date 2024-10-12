@@ -37,6 +37,8 @@ A man consists of creation and annihilation. / 創造と消滅の男です
 
 ### Research & Skills / 研究・スキル
 
+| Category | Note | 日本語 |
+| :---: | :---: | :---: |
 | Research Interest | Quantum many-body physics & chemistry | 量子多体物理・化学 |
 | Keywords | quantum chemistry, quantum dynamics, tensor network, machine learning, potential energy surface, quantum computing | 量子化学、量子ダイナミクス、テンソルネットワーク、機械学習、第一原理ポテンシャルエネルギー曲面、量子コンピューティング |
 | Programming | Python (advanced), Julia (sometimes), Rust (begginer) | Python, Julia, Rust |
