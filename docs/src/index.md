@@ -30,7 +30,7 @@ A man consists of creation and annihilation. / 創造と消滅の男です
 | :---: | :---: | :---: | :---: |
 | Pokemon | Quagsire is my favorite Pokemon | ヌオーが好き | ![Quagsire](assets/quagsire.jpg) |
 | Baseball | MLB | MLB, ベイスターズ | ![Baseball](assets/yokohama.jpg) |
-| Camera | Geek of camera (not a photographer) | 写真ではなくカメラ | |
+| Camera | Geek of camera (rather than photos) | 写真よりカメラ | |
 | Cycling | Enjoy cycling around Kyoto | 京都をサイクリング | |
 | Gundam | Gunpla | ガンプラ | ![Gundam](assets/gundum.jpg) |
 
@@ -52,8 +52,8 @@ A man consists of creation and annihilation. / 創造と消滅の男です
 | :---: | :---: | :---: |
 | [PyVibLocalizer](https://github.com/KenHino/PyVibLocalizer) | Visualize molecular vibration by Blender | 分子振動をBlenderで可視化 |
 | [Discvar](https://github.com/KenHino/Discvar) | Minimal implementation of discrete variable representation | 離散変数表現の最小実装 |
-| [PyTDSCF](https://qclovers.github.io/PyTDSCF/pytdscf.html) | Wavepacket simulator with MPS | MPSを用いた波束シミュレータ |
-| Pompon | ないしょ | ないしょ |
+| [PyTDSCF](https://github.com/QCLovers/PyTDSCF) | Wavepacket simulator with MPS | MPSを用いた波束シミュレータ |
+| [Pompon](https://github.com/KenHino/Pompon) | Machine learning potential base on tensor network | テンソルネットワークを使った機械学習ポテンシャル |
 
 ## Publications / 論文
 - [Hino, Kentaro, and Yuki Kurashige. "Encoding a Many-body Potential Energy Surface into a Grid-Based Matrix Product Operator." Journal of Chemical Theory and Computation 20.9 (2024): 3839-3849.](https://pubs.acs.org/doi/10.1021/acs.jctc.4c00046)
@@ -61,6 +61,7 @@ A man consists of creation and annihilation. / 創造と消滅の男です
 - [理論化学会会誌「フロンティア」2022年10月号 優秀講演賞 受賞寄稿](https://www.jstc.org/frontier16/)
 
 ## Prize / 受賞歴
+- [第18回分子科学討論会（京都）2024　分子科学会優秀講演賞](https://www.molsci.jp/activities/award/winner/poster/)
 - [The Excellent Poster Winmostar-JCS8 Prize](https://www.cat.hokudai.ac.jp/jcs8/award.html)
 - [第24回理論化学討論会優秀講演賞](https://www.jstc.org/conferenceaward/)
 - [QPARC Challenge 2022 Winners of Chemistry Challenge](https://www.chem-station.com/blog/2022/08/qparc-challenge.html) See also [repository](https://github.com/QunaSys/QPARC-Challenge-2022)
