@@ -1,6 +1,6 @@
 
 ---
-title: "About me"
+title: "About Me"
 author: "Kentaro HINO"
 date: "2024-11-02"
 format:
@@ -8,7 +8,7 @@ format:
     scrollable: true
     auto-stretch: true
     theme: [serif, custom.scss]
-    footer: "Kentaro HINO"
+    footer: <https://kenhino.github.io/WhoIAm/static>
     slide-number: true
     incremental: false
     smaller: true
