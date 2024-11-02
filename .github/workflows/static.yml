@@ -34,7 +34,7 @@ jobs:
       - name: Setup Julia
         uses: julia-actions/setup-julia@v2
         with:
-          version: '1.9'
+          version: '1.11'
       - name: get quarto-cli via pipx
         run: |
             sudo apt-get -y update
