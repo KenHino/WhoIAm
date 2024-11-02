@@ -35,6 +35,16 @@ jobs:
         uses: julia-actions/setup-julia@v1
         with:
           version: '1.9'
+      - name: get quarto-cli via pipx
+        run: |
+            sudo apt-get -y update
+            sudo apt-get install -y pipx pandoc
+            pipx install quarto-cli
+      - name: render by quarto
+        run: |
+            cd docs/src/aboutme
+            quarto render index.qmd
+            cd -
       - name: cmake
         run: |
             mkdir build
@@ -43,16 +53,6 @@ jobs:
             make
             ./installer
             cd ..
-      - name: get quarto-cli via pipx
-        run: |
-            sudo apt-get -y update
-            sudo apt-get install -y pipx pandoc
-            pipx install quarto-cli
-      - name: render by quarto
-        run: |
-            cd docs/aboutme
-            quarto render index.qmd
-            cd ../..
       - name: build docs
         run: |
             cd docs
