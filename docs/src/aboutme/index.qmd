@@ -60,9 +60,9 @@ Eigenstates of the Hamiltonian
 - How the **global** ab initio potential $V(\mathbf{Q})$ is defined?
 - How the Schrödinger equation in **exponential dimension space** is solved?
 
-My research: Developing theory to address these difficulties using **tensor network** (low-rank approximation). 
+My research: Developing theory to address these difficulties using **tensor network** (low-rank approximation).
 
-- [**KH** et al., *J. Chem. Theory Comput.* **2022**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.2c00243)                                     
+- [**KH** et al., *J. Chem. Theory Comput.* **2022**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.2c00243)
   - Finding low entangled coordinates $\mathbf{Q}$ for nuclear dynamics
 - [**KH** et al., *J. Chem. Throry Comput.* **2024**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.4c00046)
   - Encoding potential to multiplicative form $V(\mathbf{Q})\Psi(\mathbf{Q})$
@@ -90,7 +90,7 @@ My research: Developing theory to address these difficulties using **tensor netw
 - Library developments
   - [Machine Learning potential](https://github.com/KenHino/Pompon)
   - [Numerical grid simulation](https://github.com/KenHino/Discvar)
-  - [Tensor network wavepackt](https://github.com/KenHino/PyTDSCF)
+  - [Tensor network wavepacket](https://github.com/KenHino/PyTDSCF)
   - [3D Visualizer](https://github.com/KenHino/PyVibLocalizer)
 
 :::
