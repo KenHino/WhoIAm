@@ -45,7 +45,8 @@ jobs:
             cd ..
       - name: get quarto-cli via pipx
         run: |
-            apt-get install -y pipx pandoc
+            sudo apt-get -y update
+            sudo apt-get install -y pipx pandoc
             pipx install quarto-cli
       - name: render by quarto
         run: |
