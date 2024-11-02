@@ -62,12 +62,19 @@ Eigenstates of the Hamiltonian
 
 My research: Developing theory to address these difficulties using **tensor network** (low-rank approximation).
 
+::: {.columns}
+::: {.column width="66%"}
 - [**KH** et al., *J. Chem. Theory Comput.* **2022**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.2c00243)
   - Finding low entangled coordinates $\mathbf{Q}$ for nuclear dynamics
-- [**KH** et al., *J. Chem. Throry Comput.* **2024**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.4c00046)
+- [**KH** et al., *J. Chem. Theory Comput.* **2024**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.4c00046)
   - Encoding potential to multiplicative form $V(\mathbf{Q})\Psi(\mathbf{Q})$
 - [**KH** et al., 2024](https://arxiv.org/abs/2410.23858)
   - Wavefunction friendly tensor learning potential
+:::
+::: {.column width="33%"}
+![](cover.png)
+:::
+:::
 
 ## Skills & Developments
 
