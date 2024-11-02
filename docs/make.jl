@@ -15,6 +15,6 @@ makedocs(
     pages = [
         "HOME" => "index.md",
         "NEWS" => "news.md",
-        "MISC" => "misc.md",
+        "SLIDES" => "static.md",
     ]
 )

@@ -43,6 +43,15 @@ jobs:
             make
             ./installer
             cd ..
+      - name: get quarto-cli via pipx
+        run: |
+            apt-get install -y pipx pandoc
+            pipx install quarto-cli
+      - name: render by quarto
+        run: |
+            cd docs/aboutme
+            quarto render index.qmd
+            cd ../..
       - name: build docs
         run: |
             cd docs

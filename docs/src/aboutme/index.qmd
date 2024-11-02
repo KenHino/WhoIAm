@@ -1,0 +1,98 @@
+
+---
+title: "About me"
+author: "Kentaro HINO"
+date: "2024-11-02"
+format:
+  revealjs:
+    scrollable: true
+    auto-stretch: true
+    theme: [serif, custom.scss]
+    footer: "Kentaro HINO"
+    slide-number: true
+    incremental: false
+    smaller: true
+    controls: true
+    margin: 0.05
+
+---
+
+## History
+
+| Year | Event |
+| :---: | :---: |
+| 1999 | Born in Yokohama, Japan |
+| 2017~2021 | B.S. in Science, Faculty of Science, Kyoto University |
+| 2021~2023 | M.S. in Science, Department of Chemistry, Graduate School of Science, Kyoto University |
+| 2023~2026 (to be) | Ph.D. in Science, Department of Chemistry, Graduate School of Science, Kyoto University |
+| 2023~2026 | [JSPS Research Fellow (DC1)](https://kaken.nii.ac.jp/grant/KAKENHI-PROJECT-23KJ1334/) |
+| 2023 | QunaSys Inc. (Intern), Research about quantum computing |
+| 2024 | MC Digital Inc. (Intern), Data science for HR |
+| 2024 | Preferred Networks, Inc. (Intern), Research about machine learning molecular potential |
+
+
+## Research (1/2)
+
+First-principle simulation of nuclear dynamics
+$$
+i\hbar\frac{\partial}{\partial t}\left|\Psi(\mathbf{Q}, t)\right\rangle = \left[\hat{T}+V(\mathbf{Q}))\right]\left|\Psi(\mathbf{Q}, t)\right\rangle
+$$
+
+Numerical exact solution is possible in **only a few dimensions**.
+
+::: {.columns}
+::: {.column width="33%"}
+Potential landscape and finite element grid
+![](notebook_eigenstate_8_0.png)
+:::
+::: {.column width="33%"}
+Time evolution of wavepacket
+![](wavepacket.gif)
+:::
+::: {.column width="33%"}
+Eigenstates of the Hamiltonian
+![](notebook_eigenstate_21_0.png)
+:::
+:::
+
+## Research (2/2)
+
+- How the **global** ab initio potential $V(\mathbf{Q})$ is defined?
+- How the Schrödinger equation in **exponential dimension space** is solved?
+
+My research: Developing theory to address these difficulties using **tensor network** (low-rank approximation). 
+
+- [**KH** et al., *J. Chem. Theory Comput.* **2022**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.2c00243)                                     
+  - Finding low entangled coordinates $\mathbf{Q}$ for nuclear dynamics
+- [**KH** et al., *J. Chem. Throry Comput.* **2024**](https://pubs.acs.org/doi/abs/10.1021/acs.jctc.4c00046)
+  - Encoding potential to multiplicative form $V(\mathbf{Q})\Psi(\mathbf{Q})$
+- [**KH** et al., 2024](https://arxiv.org/abs/2410.23858)
+  - Wavefunction friendly tensor learning potential
+
+## Skills & Developments
+
+::: {.columns}
+::: {.column width="50%"}
+**Computational Chemistry**
+
+- Electronic structure calculation (Gaussian16, ORCA, BAGEL, VASP etc.)
+
+- Nuclear dynamics simulation (wavepacket, nonadiabatic MD etc.)
+
+:::
+::: {.column width="50%"}
+**Programming**
+
+- Python, Julia, C++, Rust
+
+- Linux HPC server (PBS, LDAP, NFS, PXE Boot, Docker, Singularity, k8s, etc)
+
+- Library developments
+  - [Machine Learning potential](https://github.com/KenHino/Pompon)
+  - [Numerical grid simulation](https://github.com/KenHino/Discvar)
+  - [Tensor network wavepackt](https://github.com/KenHino/PyTDSCF)
+  - [3D Visualizer](https://github.com/KenHino/PyVibLocalizer)
+
+:::
+:::
+
