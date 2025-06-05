@@ -56,9 +56,9 @@ A man consists of creation and annihilation. / 創造と消滅の男です
 | [Pompon](https://github.com/KenHino/Pompon) | Machine learning potential base on tensor network | テンソルネットワークを使った機械学習ポテンシャル |
 
 ## Publications / 論文
-- [Kentaro Hino and Yuki Kurashige, "Neural Network Matrix Product Operator: A Multi-Dimensionally Integrable Machine Learning Potential", (2024)](https://arxiv.org/abs/2410.23858)
-- [Hino, Kentaro, and Yuki Kurashige. "Encoding a Many-body Potential Energy Surface into a Grid-Based Matrix Product Operator." Journal of Chemical Theory and Computation 20.9 (2024): 3839-3849.](https://pubs.acs.org/doi/10.1021/acs.jctc.4c00046)
-- [Hino, Kentaro, and Yuki Kurashige. "Matrix Product State Formulation of the MCTDH Theory in Local Mode Representations for Anharmonic Potentials." Journal of Chemical Theory and Computation 18.6 (2022): 3347-3356.](https://pubs.acs.org/doi/10.1021/acs.jctc.2c00243)
+- [KH and Yuki Kurashige. "Neural network matrix product operator: A multi-dimensionally integrable machine learning potential." Physical Review Research 7.2 (2025): 023217.](https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.7.023217)
+- [KH and Yuki Kurashige. "Encoding a Many-body Potential Energy Surface into a Grid-Based Matrix Product Operator." Journal of Chemical Theory and Computation 20.9 (2024): 3839-3849.](https://pubs.acs.org/doi/10.1021/acs.jctc.4c00046)
+- [KH and Yuki Kurashige. "Matrix Product State Formulation of the MCTDH Theory in Local Mode Representations for Anharmonic Potentials." Journal of Chemical Theory and Computation 18.6 (2022): 3347-3356.](https://pubs.acs.org/doi/10.1021/acs.jctc.2c00243)
 - [理論化学会会誌「フロンティア」2022年10月号 優秀講演賞 受賞寄稿](https://www.jstc.org/frontier16/)
 
 ## Prize / 受賞歴
